@@ -1,0 +1,29 @@
+# KapiDiploma – dyplomy dla całej klasy naraz
+
+**Aplikacja: https://app.cappysoft.pl/KapiDiploma/**
+
+Narzędzie dla nauczyciela. Wybierasz szablon, wklejasz listę osób i drukujesz dyplomy albo podziękowania dla wszystkich.
+
+Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakładać konta. Aplikacja działa po polsku i po angielsku.
+
+## Co jest w środku
+
+- **10 szablonów:** z kapibarą, klasyczne i proste, na kartkę poziomą lub pionową.
+- **Osoby:** lista wklejona z arkusza, z pliku CSV albo z listy klasy. Dodatkowe kolumny można wstawić do napisu.
+- **Odmiana imion i nazwisk:** „dla Ani Kowalskiej”, „przyznajemy Janowi Nowakowi”. Formy, których aplikacja nie jest pewna, są zaznaczone do sprawdzenia.
+- **Wygląd:** przesuwanie napisów, czcionki, kolory, logo, podpis i pieczęć z pliku. Długie nazwiska same się zmniejszają albo przechodzą do drugiego wiersza.
+- **Druk:** A4 albo dwa dyplomy A5 na kartce ze znacznikami cięcia. Każdy dyplom można też zapisać jako obraz PNG.
+- **Własne szablony** z zapisem do pliku.
+
+## Dane
+
+Lista osób i szablony zostają w przeglądarce na tym komputerze. Nic nie jest wysyłane.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. `node tools/ogladanie.js` zapisuje zrzuty ekranów w `tools/out`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)
