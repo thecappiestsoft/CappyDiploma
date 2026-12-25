@@ -1,4 +1,4 @@
-/* KapiDiploma – ramki i gotowe szablony. Kartka A4 ma 2100 × 2970 jednostek (0,1 mm); A5 to ta sama kartka w mniejszej skali. */
+/* CappyDiploma – ramki i gotowe szablony. Kartka A4 ma 2100 × 2970 jednostek (0,1 mm); A5 to ta sama kartka w mniejszej skali. */
 (function (g) {
   'use strict';
   const D = g.SZA = {}, { s } = KT, los = z => () => { z = (z + 0x6D2B79F5) | 0; let t = Math.imul(z ^ (z >>> 15), 1 | z); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };

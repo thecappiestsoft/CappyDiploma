@@ -1,6 +1,6 @@
-# KapiDiploma – dyplomy dla całej klasy naraz
+# CappyDiploma – dyplomy dla całej klasy naraz
 
-**Aplikacja: https://app.cappysoft.pl/KapiDiploma/**
+**Aplikacja: https://app.cappysoft.pl/CappyDiploma/**
 
 Narzędzie dla nauczyciela. Wybierasz szablon, wklejasz listę osób i drukujesz dyplomy albo podziękowania dla wszystkich.
 
