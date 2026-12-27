@@ -22,6 +22,7 @@ Błędy WCAG w axe przed i po poprawkach: 40 → 0. Liczone łącznie na wszystk
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
 - [x] Zwiększone odstępy tekstu nie psują układu (1.4.12)
 - [x] Cele kliknięcia co najmniej 24 px (2.5.8)
+- [x] Aplikacja ostrzega, gdy koloru napisu nie widać na tle dyplomu (1.4.3)
 
 ## Do zrobienia
 
@@ -29,7 +30,6 @@ Błędy WCAG w axe przed i po poprawkach: 40 → 0. Liczone łącznie na wszystk
 
 ## Znane ograniczenia
 
-- Kolory napisów na dyplomie wybiera autor. Aplikacja nie sprawdza ich kontrastu.
 - Podgląd dyplomu czytnik podaje jako obraz z imieniem i nazwiskiem. Treść napisów jest w zakładce „Wygląd”.
 
 ## Zgłaszanie problemów

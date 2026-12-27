@@ -33,3 +33,4 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 /* 1.4.12: zwiększone odstępy między literami i słowami nie wypychają treści poza wąski ekran */
 @media (max-width: 420px) { header .rzad:has(.logo), header .logo, header .logo span { min-width: 0; } header .logo span { overflow-wrap: anywhere; } header .rzad > button { flex: none; } }
 @media (max-width: 360px) { .krok { min-width: 0; overflow-wrap: anywhere; } .dwa > * { min-width: 0; } }
+.uw-k { margin: 6px 0; padding: 8px 12px; border-radius: 8px; background: #fff3d6; color: #6b3a00; border: 1px solid #b26a00; font-weight: 700; } .uw-k:empty { display: none; }
